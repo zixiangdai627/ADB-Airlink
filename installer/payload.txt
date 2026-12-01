@@ -1,0 +1,18 @@
+res.app	AirLink ADB.exe
+res.adb	adb\adb.exe
+res.winapi	adb\AdbWinApi.dll
+res.winusb	adb\AdbWinUsbApi.dll
+res.readme	使用说明.txt
+res.p1	预览.png
+res.p2	屏幕控制预览.png
+res.p3	命令行上传预览.png
+res.p4	安装应用预览.png
+res.p5	应用市场预览.png
+res.p6	文件管理预览.png
+res.p7	清理无用文件预览.png
+res.r2	README.English.txt
+res.r3	README.French.txt
+res.r4	README.Italian.txt
+res.r5	README.German.txt
+res.r6	README.Spanish.txt
+res.r7	README.TraditionalChinese.txt
